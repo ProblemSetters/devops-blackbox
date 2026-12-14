@@ -4,6 +4,6 @@ https://github.com/ProblemSetters/devops-blackbox/blob/2404/module/ansible-aws/c
 
 ## Overview
 
-Ansible+AWS "check" action "provision" step
+Ansible+AWS module "check" action "provision" step
 
 
